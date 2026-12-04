@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Python and Vibe Coding">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="55%" stop-color="#131929" />
+      <stop offset="100%" stop-color="#1a1b27" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#70a5fd" />
+      <stop offset="100%" stop-color="#2ee6c5" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#2ee6c5" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2ee6c5" stop-opacity="0.18" />
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2ee6c5" />
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2ee6c5" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2ee6c5" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.14" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="218" rx="14" ry="14" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+      .cursor { animation: blink 1.05s steps(2, start) infinite; }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+
+      .dot-pulse { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+
+      .orb-float { animation: orbFloat 7s ease-in-out infinite alternate; }
+      @keyframes orbFloat {
+        0% { transform: translate(0px, 0px); }
+        100% { transform: translate(18px, -10px); }
+      }
+
+      .wave-a { animation: waveSlideA 11s linear infinite; }
+      .wave-b { animation: waveSlideB 16s linear infinite; }
+      @keyframes waveSlideA {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-450px); }
+      }
+      @keyframes waveSlideB {
+        0% { transform: translateX(-450px); }
+        100% { transform: translateX(0); }
+      }
+
+      .eq { transform-box: fill-box; transform-origin: center bottom; }
+      .eq1 { animation: eqAnim 1.3s ease-in-out infinite alternate; }
+      .eq2 { animation: eqAnim 0.95s ease-in-out 0.15s infinite alternate; }
+      .eq3 { animation: eqAnim 1.15s ease-in-out 0.3s infinite alternate; }
+      .eq4 { animation: eqAnim 0.85s ease-in-out 0.1s infinite alternate; }
+      .eq5 { animation: eqAnim 1.4s ease-in-out 0.25s infinite alternate; }
+      .eq6 { animation: eqAnim 1.0s ease-in-out 0.4s infinite alternate; }
+      .eq7 { animation: eqAnim 1.25s ease-in-out 0.2s infinite alternate; }
+      .eq8 { animation: eqAnim 0.9s ease-in-out 0.35s infinite alternate; }
+      @keyframes eqAnim {
+        0% { transform: scaleY(0.28); opacity: 0.55; }
+        100% { transform: scaleY(1); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Subtle Dot Grid -->
+    <rect x="0" y="0" width="900" height="220" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="900" height="220" fill="url(#dotGrid)" />
+
+    <!-- Soft Ambient Glows -->
+    <circle cx="170" cy="45" r="190" fill="url(#orbBlue)" class="orb-float" />
+    <circle cx="760" cy="145" r="185" fill="url(#orbCyan)" class="orb-float" />
+
+    <!-- Top Terminal Bar -->
+    <circle cx="32" cy="30" r="4.5" fill="#475569" />
+    <circle cx="48" cy="30" r="4.5" fill="#475569" />
+    <circle cx="64" cy="30" r="4.5" fill="#475569" />
+    <text x="84" y="34" class="mono" font-size="12" fill="#94a3b8" letter-spacing="0.5">~/python-vibe-lab</text>
+
+    <!-- Status Pill -->
+    <rect x="652" y="17" width="218" height="26" rx="13" fill="#0f172a" fill-opacity="0.85" stroke="#2ee6c5" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="670" cy="30" r="4" fill="#2ee6c5" class="dot-pulse" />
+    <text x="682" y="34" class="mono" font-size="11" font-weight="600" fill="#cbd5e1" letter-spacing="0.8">PYTHON • VIBE CODING</text>
+
+    <!-- Main Headline -->
+    <text x="42" y="106" class="sans" font-size="40" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.6">Python &amp; Vibe Coding</text>
+    <rect x="478" y="75" width="4" height="36" rx="2" fill="#2ee6c5" class="cursor" />
+
+    <!-- Subtitle -->
+    <text x="44" y="138" class="mono" font-size="14" fill="#94a3b8">
+      Fast Prototypes  ·  Audio &amp; Speech Systems  ·  Interactive 3D Web
+    </text>
+
+    <!-- Live Animated Equalizer Bars (Right Accent) -->
+    <g transform="translate(690, 68)">
+      <rect x="0"   y="26" width="10" height="58" rx="5" fill="url(#barGrad)" class="eq eq1" />
+      <rect x="20"  y="12" width="10" height="72" rx="5" fill="url(#barGrad)" class="eq eq2" />
+      <rect x="40"  y="20" width="10" height="64" rx="5" fill="url(#barGrad)" class="eq eq3" />
+      <rect x="60"  y="4"  width="10" height="80" rx="5" fill="url(#barGrad)" class="eq eq4" />
+      <rect x="80"  y="16" width="10" height="68" rx="5" fill="url(#barGrad)" class="eq eq5" />
+      <rect x="100" y="8"  width="10" height="76" rx="5" fill="url(#barGrad)" class="eq eq6" />
+      <rect x="120" y="24" width="10" height="60" rx="5" fill="url(#barGrad)" class="eq eq7" />
+      <rect x="140" y="34" width="10" height="50" rx="5" fill="url(#barGrad)" class="eq eq8" />
+    </g>
+
+    <!-- Animated Bottom Waves -->
+    <g class="wave-b">
+      <path d="M 0 184 Q 112.5 162, 225 184 T 450 184 T 675 184 T 900 184 T 1125 184 T 1350 184 L 1350 220 L 0 220 Z" fill="url(#waveGrad2)" />
+    </g>
+    <g class="wave-a">
+      <path d="M 0 192 Q 112.5 174, 225 192 T 450 192 T 675 192 T 900 192 T 1125 192 T 1350 192 L 1350 220 L 0 220 Z" fill="url(#waveGrad1)" />
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="898" height="218" rx="14" ry="14" fill="none" stroke="#2a354b" stroke-width="1.5" />
+</svg>
